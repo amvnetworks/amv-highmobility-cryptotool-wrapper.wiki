@@ -1,6 +1,12 @@
-To build the project simply execute the build gradle task:
+To build the project simply execute the `build` gradle task:
 ```bash
 ./gradlew clean build
+```
+
+## IDE
+this library uses lombok. enable annotation processing in your ide.
+```bash
+./gradlew installLombok
 ```
 
 ## Create A Release
@@ -21,10 +27,4 @@ To build the project simply execute the build gradle task:
 ## Release To Local Repository
 ```bash
 ./gradlew clean build publishToMavenLocal
-```
-
-## IDE
-this library uses lombok. enable annotation processing in your ide.
-```bash
-./gradlew installLombok
 ```
