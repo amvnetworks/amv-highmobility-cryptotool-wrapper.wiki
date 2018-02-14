@@ -1,4 +1,5 @@
-To build the project simply execute the build gradle task:```bash
+To build the project simply execute the build gradle task:
+```bash
 ./gradlew clean build
 ```
 
@@ -7,7 +8,7 @@ To build the project simply execute the build gradle task:```bash
 ./gradlew final -Prelease.scope=patch|minor|major
 ```
 
-## release to bintray
+## Release To Bintray
 ```bash
 ./gradlew clean build bintrayUpload
     -Prelease.stage=final
@@ -17,12 +18,12 @@ To build the project simply execute the build gradle task:```bash
     -PbintrayApiKey=${apiKey} 
 ```
 
-## release to local repository
+## Release To Local Repository
 ```bash
 ./gradlew clean build publishToMavenLocal
 ```
 
-## ide
+## IDE
 this library uses lombok. enable annotation processing in your ide.
 ```bash
 ./gradlew installLombok
